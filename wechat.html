@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>公众号排版 · 从 60 分到 90 分</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f5f1;color:#282926;margin:0;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;background:#fbfaf7;border-bottom:1px solid #dedbd5;z-index:1}
+nav,main{max-width:800px;margin:auto}
+nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 20px}
+nav b{margin-right:auto;letter-spacing:1px}
+button{font:inherit;font-weight:500;border:1px solid #dad8d1;color:#333733;border-radius:7px;padding:8px 14px;background:white;cursor:pointer}
+button:hover{border-color:#a7472d}
+#copy{color:white;background:#963f28;border-color:#963f28}
+#msg{margin:auto;max-width:800px;padding:0 20px 12px;color:#655c53;font-size:14px}
+main{padding:0 20px 50px}
+.title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:28px 0 20px}
+h1{font-size:clamp(20px,4vw,27px);margin:0}
+.title button{white-space:nowrap}
+aside{font-size:13px;color:#706d64;margin-bottom:12px}
+#paper{padding:40px 45px;background:white;border:1px solid #e6e3dc;border-radius:6px}
+@media(max-width:600px){nav{gap:7px;padding:12px 14px}nav b{font-size:13px}button{padding:8px;font-size:14px}main{padding:0 12px 20px}#paper{padding:22px 14px}#msg{padding:0 14px 10px;font-size:13px}}
+</style></head>
+<body>
+<header><nav><b>咕咕随笔</b><button id="save">下载 HTML</button><button id="copy">复制带格式正文</button></nav>
+<div role="status" id="msg">在电脑上复制后，点击公众号编辑器的正文区，按 Ctrl + V 粘贴。</div></header>
+<main>
+<div class="title"><h1 id="title">从 60 分到 90 分</h1><button id="copyTitle">复制标题</button></div>
+<aside>正文预览 · 含文末署名，不含标题、工具栏和阅读控件</aside>
+<div id="paper"><section id="story" style="font-family:'PingFang SC','Microsoft YaHei',sans-serif;overflow-wrap:break-word;"><p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">这段时间经常能看到网上有人分享，自己如何在没有任何编程、美术基础的情况下，仅仅通过几段对话，就让 AI 独立完成了一款游戏/视频/模型/特效/音频等等等等。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">也经常看到有些评论谈及到可以替代大部分人的工作与专业能力，包括这段时间以前朋友，也发了很多自己做的游戏和视频还有 vocaloid，渲染实机，也总充斥着会被 ai代替的焦虑感。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">但小钟觉得大可不必如此焦虑与恐慌。我还是觉得，现在的 AI 只是具备了将人们从 0 分提升到 60 分的能力，而从 60 分到 90 分的距离，可能就是普通人和专业人士之间的差距。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;padding:14px 0 0;border-top:1px solid #dedbd5;"><span style="font-family:Georgia,'Songti SC',SimSun,serif;font-size:24px;font-style:italic;color:#a7472d;">0 → 60</span><br>从 0 分到 60 分，解决的往往是<strong style="font-weight:bold;">「我不会做」</strong>的问题。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;padding:14px 0 0;border-top:1px solid #dedbd5;"><span style="font-family:Georgia,'Songti SC',SimSun,serif;font-size:24px;font-style:italic;color:#a7472d;">60 → 90</span><br>从 60 分到 90 分，解决的往往是<strong style="font-weight:bold;">「我知道哪里做得不好，为什么不好，以及应该怎么改」</strong>的问题。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">我觉得，这也是为什么同样使用一个模型，不同的人最终产出的东西却可能天差地别。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">这也引出了我的几个核心观点。</p>
+<h2 style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;font-family:Georgia,'Songti SC',SimSun,serif;border-top:1px solid #dedbd5;margin:38px 0 20px;padding-top:16px;font-size:20px;font-weight:bold;line-height:1.65;"><span style="font-family:Georgia,serif;font-style:italic;font-size:23px;font-weight:normal;color:#a7472d;">01</span><br>驾驶 AI 的机师很重要，AI 时代可能会让基础知识的重要性重新回到一个非常高的位置。</h2>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">这段时间，Masaki 送了我一套 Teto 的声库。我在没有乐理基础的情况下，只能去尝试复刻一些歌曲，编曲对我来说难如登天。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">在编曲的时候，大部分时间我只能跟 AI 说：</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;font-family:Georgia,'Songti SC',SimSun,serif;background-color:#f5f2ec;padding:16px;border-left:3px solid #a7472d;">我觉得这段听起来有点奇怪，没有原版那种感觉，能不能再调整一下？</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">这个时候，我实际上把问题的诊断权、解决方案的选择权、执行权全部交给了 AI，<span style="font-weight:bold;background-color:#f5e8e0;">而 AI 恰好又是那个可能制造问题的人。</span></p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">但如果掌握了一定的乐理和音乐制作知识，我可能就会说：</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;font-family:Georgia,'Songti SC',SimSun,serif;background-color:#f5f2ec;padding:16px;border-left:3px solid #a7472d;">这里的音高过渡太生硬了，辅音进入得太晚，副歌前的换气不自然，力度变化太平，尾音的颤音幅度也太大了。</p>
+<h2 style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;font-family:Georgia,'Songti SC',SimSun,serif;border-top:1px solid #dedbd5;margin:38px 0 20px;padding-top:16px;font-size:20px;font-weight:bold;line-height:1.65;"><span style="font-family:Georgia,serif;font-style:italic;font-size:23px;font-weight:normal;color:#a7472d;">02</span><br>未来对多领域基础知识＋单领域专业深度的 T 型人才，以后会具优势</h2>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">过去学习一门知识，是为了获得独立完成某项工作的能力。未来学习一门知识，很大程度上是为了获得<span style="font-weight:bold;background-color:#f5e8e0;">驾驭、判断、干预这项工作的能力。</span></p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">我们不一定需要成为专业的作曲家、程序员、原画师或动画师。但如果能够理解这些领域的基本运行规律，同时在某一个专业领域拥有足够的深度，那么就有机会独立调动过去需要一个团队才能拥有的生产能力。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">值得一提的是，基于上面的内容，我觉得有一个比较反直觉的点。AI 的发展会让「一般程度的专精」贬值，同时让<strong style="font-weight:bold;">「极高程度的专精」和「具备专业深度的通才」更加值钱。</strong></p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">这里举一个例子</p><table style="width:100%;table-layout:fixed;border-collapse:collapse;margin:12px 0 24px;"><thead><tr><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:left;width:32%;padding-left:6px;background-color:#f2f0ea;font-weight:bold;color:#2b2b29;">能力结构</th><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f2f0ea;font-weight:bold;color:#2b2b29;">策划</th><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f2f0ea;font-weight:bold;color:#2b2b29;">编程</th><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f2f0ea;font-weight:bold;color:#2b2b29;">美术</th><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f2f0ea;font-weight:bold;color:#2b2b29;">音乐</th><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f2f0ea;font-weight:bold;color:#2b2b29;">动画</th></tr>
+</thead><tbody><tr><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:left;width:32%;padding-left:6px;background-color:#ffffff;font-weight:normal;color:#2b2b29;">纯粹的通才</th><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">40</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">40</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">40</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">40</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">40</td></tr>
+<tr><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:left;width:32%;padding-left:6px;background-color:#ffffff;font-weight:normal;color:#2b2b29;">单领域专家</th><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">95</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">10</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">10</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">10</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">10</td></tr>
+<tr><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:left;width:32%;padding-left:6px;background-color:#f5e8e0;font-weight:bold;color:#a7472d;">具备专业深度的通才</th><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f5e8e0;font-weight:bold;color:#a7472d;">85</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f5e8e0;font-weight:bold;color:#a7472d;">60</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f5e8e0;font-weight:bold;color:#a7472d;">60</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f5e8e0;font-weight:bold;color:#a7472d;">60</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#f5e8e0;font-weight:bold;color:#a7472d;">60</td></tr>
+<tr><th style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:left;width:32%;padding-left:6px;background-color:#ffffff;font-weight:normal;color:#2b2b29;">顶尖专家</th><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">99</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">10</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">10</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">10</td><td style="border:1px solid #dedbd5;font-size:12px;line-height:1.6;padding:11px 2px;text-align:center;background-color:#ffffff;font-weight:normal;color:#2b2b29;">10</td></tr></tbody></table>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">我个人认为，AI 对第三种人的放大作用可能是最大的。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">因为他既有一个足够深入的领域作为认知基础，又能够理解其他领域的工作原理，从而有效地调用 AI 完成跨领域的工作。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">而第二种人虽然依旧具备很强的竞争力，但他可能需要依赖第三种人来整合整个项目。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">第四种人依然具有极强的稀缺性，因为他可能正在探索整个行业都尚未解决的问题。</p>
+<h2 style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;font-family:Georgia,'Songti SC',SimSun,serif;border-top:1px solid #dedbd5;margin:38px 0 20px;padding-top:16px;font-size:20px;font-weight:bold;line-height:1.65;"><span style="font-family:Georgia,serif;font-style:italic;font-size:23px;font-weight:normal;color:#a7472d;">03</span><br>语言表达能力，可能正在从一种沟通能力，逐渐演变为一种直接的生产能力。</h2>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">xQc 这段时间的直播让我印象很深。一个 5 分钟的视频，他说了 15 分钟的 prompt。虽然大家都在调侃他啥也不会，是「猴子编程」，但他确实能够很清晰地表达出自己所能想象到的最好的画面和想法。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">过去，一个人的语言表达能力再强，如果他不会编程、不会建模、不会作曲，他依然需要找到对应的专业人士来帮助他实现自己的想法。<span style="font-weight:bold;background-color:#f5e8e0;">但现在，语言本身就可以直接驱动生产。</span></p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">我觉得在未来，以下几种能力会越来越重要。</p>
+<ul style="margin:0 0 22px;padding-left:22px;list-style:disc;"><li style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;margin-bottom:12px;"><strong style="font-weight:bold;">定义问题的能力</strong>——知道自己究竟想解决什么。</li>
+<li style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;margin-bottom:12px;"><strong style="font-weight:bold;">审美与判断能力</strong>——能够识别优秀与平庸之间的差距。</li>
+<li style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;margin-bottom:12px;"><strong style="font-weight:bold;">独立思考能力</strong>——即使 AI 给出了逻辑完整、听起来非常合理的解释，依然敢于质疑。</li></ul>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">我甚至觉得，未来人与 AI 交流的过程，本身就可以成为一种思维训练。</p>
+<p style="text-align:center;font-size:12px;letter-spacing:8px;color:#a7472d;margin:40px 0;">⋅ ◆ ⋅</p><p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">最后，我想，未来究竟还有什么能够决定一个人的上限？也许是认知的深度、知识的广度、独立思考的能力、审美与判断力、语言表达的准确性，以及将不同领域的知识统筹起来的能力。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">过去，我们受限于自身的时间、精力和技术水平，很多想法终其一生都只能停留在想象之中。而现在，我们正逐渐拥有将这些想法付诸实践的机会。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">AI 能够拓展一个人的能力边界，但这种能力边界的拓展，并不意味着认知边界也会随之拓展。</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">而当有一天，我们每个人都能够以极低的成本，调动过去只有一个庞大组织才能拥有的生产力时，</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">我希望那时候困扰我的问题，已经从曾经的——</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;font-family:Georgia,'Songti SC',SimSun,serif;color:#746e68;">「我想做这件事，但我没有能力实现它。」</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;">变成了——</p>
+<p style="font-size:16px;line-height:1.95;letter-spacing:0.4px;color:#2b2b29;margin:0 0 22px;text-align:left;font-family:Georgia,'Songti SC',SimSun,serif;font-size:21px;font-weight:bold;color:#a7472d;">「既然我已经有能力实现它，那么我究竟想为这个世界创造些什么？」</p>
+<p style="text-align:right;font-size:16px;line-height:2;color:#746e68;margin:32px 0 16px;">—— 咕咕</p></section></div>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const message = text => { el('msg').textContent = text; };
+function manual(node) {
+  const selection = window.getSelection();
+  const range = document.createRange();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  try { return document.execCommand('copy'); } catch { return false; }
+}
+async function copyArticle(titleOnly) {
+  const node = el(titleOnly ? 'title' : 'story');
+  const text = node.innerText;
+  let ok = false;
+  try {
+    if (titleOnly) {
+      await navigator.clipboard.writeText(text);
+    } else {
+      const item = new ClipboardItem({
+        'text/html': new Blob([node.outerHTML], {type:'text/html'}),
+        'text/plain': new Blob([text], {type:'text/plain'})
+      });
+      await navigator.clipboard.write([item]);
+    }
+    ok = true;
+  } catch {
+    ok = manual(node);
+  }
+  if (ok) {
+    message(titleOnly ? '标题已复制，请粘贴到标题栏。' : '正文已复制。请用 Ctrl + V 粘贴，预览时检查表格和引用。');
+  } else {
+    message('已选中内容，请按 Ctrl + C 复制，或使用系统菜单中的“复制”。');
+  }
+}
+el('copy').onclick = () => copyArticle(false);
+el('copyTitle').onclick = () => copyArticle(true);
+el('save').onclick = () => {
+  const content = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>从 60 分到 90 分</title></head><body>' + el('story').outerHTML + '</body></html>';
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([content],{type:'text/html;charset=utf-8'}));
+  a.download = '从60分到90分-公众号正文.html';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href),30000);
+  message('已请求下载正文文件。导入时请选择支持 HTML 的入口。');
+};
+</script></body></html>
